@@ -1,5 +1,8 @@
 import urllib.request, urllib.parse, xml.etree.ElementTree as ET, json, datetime, pathlib
-queries=['日月光 高雄 擴廠 產能','日月光 K12 K22 K61','日月光 K18B K28','日月光 楠梓 第三園區 楠電','日月光 高雄 先進封裝 設備 檢測']
+queries=['日月光 高雄 擴廠 產能','日月光 楠梓 產線 封裝','日月光 大社 K27 K28','日月光 路竹 K61','日月光 台南 南科 K71','日月光 高雄 先進封裝 設備 檢測','日月光 K19A','日月光 K18B']
+plants=json.loads(pathlib.Path('data/plants.json').read_text())
+queries += ['日月光 '+x['id'] for x in plants if x['id'].startswith('K') and x['id'] not in ['K19A','K18B','K61','K71']]
+
 p=pathlib.Path('data/news.json'); old=json.loads(p.read_text()) if p.exists() else {'items':[]}; items={i['url']:i for i in old['items']}; success=0
 for q in queries:
  try:
@@ -16,4 +19,4 @@ from email.utils import parsedate_to_datetime
 def sort(i):
  try:return parsedate_to_datetime(i['date']).timestamp()
  except:return 0
-p.write_text(json.dumps({'updated':datetime.datetime.now(datetime.timezone.utc).isoformat(),'items':sorted(items.values(),key=sort,reverse=True)[:200]},ensure_ascii=False,indent=2))
+p.write_text(json.dumps({'updated':datetime.datetime.now(datetime.timezone.utc).isoformat(),'items':sorted(items.values(),key=sort,reverse=True)[:1500]},ensure_ascii=False,indent=2))

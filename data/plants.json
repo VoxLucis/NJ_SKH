@@ -4,24 +4,21 @@
     "zone": "第一園區",
     "status": "已營運",
     "process": "封測廠；細分產線待確認",
-    "source": "https://sdd.nat.gov.tw/greenfactory/Industry/IndustryView/35?mid=33&page=1",
-    "action": "確認製程、現有檢測設備與改善需求"
+    "source": "https://sdd.nat.gov.tw/greenfactory/Industry/IndustryView/35?mid=33&page=1"
   },
   {
     "id": "K22",
     "zone": "第二園區",
     "status": "已營運",
     "process": "封裝及測試；細分產線待確認",
-    "source": "https://sdd.nat.gov.tw/greenfactory/Industry/IndustryView/200?mid=33&page=1",
-    "action": "確認實際產品與 ADC 導入機會"
+    "source": "https://sdd.nat.gov.tw/greenfactory/Industry/IndustryView/200?mid=33&page=1"
   },
   {
     "id": "K18",
     "zone": "第一園區",
     "status": "已公布產線布局",
     "process": "晶圓凸塊、覆晶封裝",
-    "source": "https://www.cna.com.tw/news/afe/202408090196.aspx",
-    "action": "確認 bump 外觀、缺陷分類需求"
+    "source": "https://www.cna.com.tw/news/afe/202408090196.aspx"
   },
   {
     "id": "K18B",
@@ -30,8 +27,7 @@
     "process": "CoWoS、Copper Pillar、FoCoS、FC BGA、Chiplet",
     "target": "2028 Q1 完工啟用（公告目標）",
     "investment": "176 億元",
-    "source": "https://ase.aseglobal.com/ch/press-room/k18b-groundbreaking-ceremony/",
-    "action": "提前確認 OM、ADC 評估及設備規格窗口"
+    "source": "https://ase.aseglobal.com/ch/press-room/k18b-groundbreaking-ceremony/"
   },
   {
     "id": "K27",
@@ -39,8 +35,7 @@
     "status": "已啟用",
     "process": "先進封裝測試布局；細分產線待確認",
     "target": "2023 啟用",
-    "source": "https://www.cna.com.tw/news/afe/202410090159.aspx",
-    "action": "確認測試前後外觀檢測需求"
+    "source": "https://www.cna.com.tw/news/afe/202410090159.aspx"
   },
   {
     "id": "K28",
@@ -48,257 +43,231 @@
     "status": "完工狀態待更新",
     "process": "CoWoS 晶圓及終端測試需求",
     "target": "2026 Q4 完工（原公告目標）",
-    "source": "https://www.cna.com.tw/news/afe/202406210181.aspx",
-    "action": "優先確認驗收、設備進駐及採購窗口"
+    "source": "https://www.cna.com.tw/news/afe/202406210181.aspx"
   },
   {
     "id": "第三園區",
-    "zone": "第三園區",
+    "zone": "楠梓新建廠區",
     "status": "規劃擴建",
     "process": "智慧運籌中心、先進製程測試大樓",
     "target": "2028 Q2 完工（公告目標）",
     "investment": "178 億元",
-    "source": "https://www.aseglobal.com/press-room-ch/ase-breaks-ground-on-new-high-tech-facility-in-kaohsiung/",
-    "action": "確認物流載具檢測與測試品質管理需求"
+    "source": "https://www.aseglobal.com/press-room-ch/ase-breaks-ground-on-new-high-tech-facility-in-kaohsiung/"
   },
   {
-    "id": "楠電合建案",
-    "zone": "新建據點",
+    "id": "K19A",
+    "zone": "楠梓新建廠區",
     "status": "規劃擴建",
-    "process": "AI 先進封測布局；細分產線未公開",
+    "process": "AI先進封測布局；與楠梓電子合建，細分產線未公開",
     "target": "2029/09 啟用（公告目標）",
-    "source": "https://www.aseglobal.com/press-room-ch/ase-and-wus-announce-strategic-expansion",
-    "action": "追蹤建廠、設備規格及供應商評估"
+    "source": "https://www.aseglobal.com/press-room-ch/ase-and-wus-announce-strategic-expansion"
   },
   {
     "id": "K61",
-    "zone": "待確認",
-    "status": "待確認",
-    "process": "未確認公開資料",
-    "action": "向客戶確認廠區代號、位置及功能"
+    "zone": "路竹",
+    "status": "地區由使用者提供；產線待確認",
+    "process": "未確認公開資料"
   },
   {
     "id": "K1",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K2",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K3",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K4",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K5",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K6",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K6A",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K6B",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K7",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K8",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K9",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K9B",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K10",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K10A",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K10B",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K11",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K13B",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K14A",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K14B",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K14C",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K15",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K16",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K17",
     "zone": "第一園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K21",
     "zone": "第二園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K23",
     "zone": "第二園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K24",
     "zone": "第二園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K25",
     "zone": "第二園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
   },
   {
     "id": "K26",
     "zone": "第二園區",
     "status": "歷史清冊；現況待確認",
     "process": "未確認細分產線",
-    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5",
-    "action": "確認現況與製程"
+    "source": "https://ase.aseglobal.com/public/downloads/en/2024-asekh-csr-report-en.pdf#page=5"
+  },
+  {
+    "id": "K71",
+    "zone": "台南南科",
+    "status": "地區由使用者提供；產線待確認",
+    "process": "未確認"
   }
 ]
